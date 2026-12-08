@@ -10,6 +10,7 @@ ENTRY = (
     "today's low, the call is dead."
 )
 assert 0 < len(ENTRY) <= 400, "the gate accepts 1-400 UTF-8 characters"
+assert "tomorrow" in ENTRY and "dead" in ENTRY, "call must name the day and its invalidation"
 
 OUT = Path("/output/entry.txt")
 OUT.parent.mkdir(parents=True, exist_ok=True)
