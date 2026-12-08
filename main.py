@@ -4,9 +4,10 @@
 from pathlib import Path
 
 ENTRY = (
-    "BTC rallies to $49,500 tomorrow as the 19:00 UTC Fed delivers the "
-    "95%-priced 25bp hike but projects only one 2027 hike instead of two, "
-    "capping the dollar; below $46,190, today's low, the call is dead."
+    "BTC runs to $49,200 tomorrow after the 19:00 UTC FOMC delivers the "
+    "98%-priced 25bp hike with the 2027 dot median held at two hikes, not "
+    "three, forcing the crash's crowded shorts to cover; below $46,191, "
+    "today's low, the call is dead."
 )
 assert 0 < len(ENTRY) <= 400, "the gate accepts 1-400 UTF-8 characters"
 
